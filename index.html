@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sơn Son Thếp Vàng Tiên Nộn</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--gold:#D4AF37;
+--bg:#0a0a0a;
+--card:#151515;
+--text:#eee;
+--sub:#aaa;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter';background:var(--bg);color:var(--text);scroll-behavior:smooth}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1617791160536-598cf32026fb?q=80&w=1964');
+background-size:cover;
+}
+.hero h1{
+font-family:'Playfair Display';
+font-size:4rem;
+color:var(--gold);
+}
+.hero p{color:var(--sub);margin-top:10px}
+
+/* SECTION */
+.section{max-width:1100px;margin:auto;padding:100px 20px}
+.title{
+text-align:center;
+font-size:2rem;
+margin-bottom:50px;
+color:var(--gold);
+}
+
+/* CARD */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px
+}
+.card{
+background:var(--card);
+padding:25px;
+border-radius:12px;
+transition:.3s;
+border:1px solid rgba(255,255,255,.05)
+}
+.card:hover{
+transform:translateY(-5px);
+border-color:var(--gold)
+}
+
+/* TIMELINE */
+.timeline div{
+margin:20px 0;
+padding-left:15px;
+border-left:3px solid var(--gold)
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px
+}
+.gallery img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+filter:brightness(.7);
+transition:.4s
+}
+.gallery img:hover{
+filter:brightness(1);
+transform:scale(1.05)
+}
+
+/* CTA */
+.cta{
+text-align:center;
+margin-top:80px
+}
+.cta button{
+padding:14px 30px;
+background:var(--gold);
+border:none;
+cursor:pointer;
+font-weight:bold
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:40px;
+color:#777
+}
+
+/* ANIMATION */
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s
+}
+.fade.show{
+opacity:1;
+transform:translateY(0)
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<h1 class="fade">SƠN SON THẾP VÀNG</h1>
+<p class="fade">Làng Tiên Nộn - Di sản cung đình Huế</p>
+</section>
+
+<!-- GIỚI THIỆU -->
+<section class="section">
+<h2 class="title fade">Làng nghề truyền thống</h2>
+<div class="grid">
+<div class="card fade">
+Nghề sơn mài ở Huế bắt nguồn từ các làng Triều Sơn, Địa Linh và đặc biệt là Tiên Nộn – cái nôi lưu giữ tinh hoa.
+</div>
+<div class="card fade">
+Dưới triều vua Khải Định, nghệ nhân Tiên Nộn phục chế sơn son thếp vàng tại Đại Nội Huế.
+</div>
+</div>
+</section>
+
+<!-- ĐẶC ĐIỂM -->
+<section class="section">
+<h2 class="title fade">Đặc điểm nổi bật</h2>
+<div class="grid">
+<div class="card fade">
+<b>Sản phẩm tinh xảo:</b> đồ thờ, khung tranh, nội thất cao cấp.
+</div>
+<div class="card fade">
+<b>Kỹ thuật công phu:</b> sơn và mài từ 5–7 lớp.
+</div>
+<div class="card fade">
+<b>Văn hóa cung đình:</b> hoa văn và màu sắc truyền thống Huế.
+</div>
+</div>
+</section>
+
+<!-- Ý NGHĨA -->
+<section class="section">
+<h2 class="title fade">Ý nghĩa văn hóa</h2>
+<div class="card fade">
+Tiên Nộn là biểu tượng của tinh hoa thủ công, sự kiên nhẫn và văn hóa tâm linh Huế.
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section">
+<h2 class="title fade">Hành trình lịch sử</h2>
+<div class="timeline fade">
+<div>Thời phong kiến: phát triển trong cung đình</div>
+<div>Trải qua chiến tranh: vẫn được gìn giữ</div>
+<div>Hiện nay: phát triển du lịch và sáng tạo</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+<h2 class="title fade">Hình ảnh</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1581091215367-59ab6b0b7a0a">
+<img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+</div>
+</section>
+
+<!-- QUẢNG BÁ -->
+<section class="section">
+<h2 class="title fade">Đề xuất quảng bá</h2>
+<div class="grid">
+<div class="card fade">Du lịch trải nghiệm thếp vàng</div>
+<div class="card fade">Sản phẩm nhỏ gọn cho du khách</div>
+<div class="card fade">Quảng bá TikTok, Facebook</div>
+<div class="card fade">Liên kết làng nghề khác</div>
+</div>
+
+<div class="cta fade">
+<button>Khám phá ngay</button>
+</div>
+</section>
+
+<footer>
+© 2026 Sơn Son Thếp Vàng - Nhóm 2 Tổ 4
+</footer>
+
+<script>
+const els=document.querySelectorAll('.fade');
+const obs=new IntersectionObserver(e=>{
+e.forEach(x=>{
+if(x.isIntersecting) x.target.classList.add('show')
+})
+});
+els.forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
